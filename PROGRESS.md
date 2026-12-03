@@ -1,46 +1,55 @@
 # BINARY FRONTIER — PROGRESS TRACKER
 
-**Current Campaign:** 00 — The Awakening  
-**Current Level:** Level 0 — Establish the Base  
-**Start Date:** 01 December 2026  
+**Current Campaign:** 00 — The Awakening
+**Current Level:** Level 1 — Memory Has a Structure
+**Start Date:** 01 December 2026
 **Status:** In Progress
 
-## Infrastructure Milestones
+## Campaign 00 — Infrastructure Milestones
 
 | Mission | Status |
 |---|---|
 | Ubuntu Server installation | Complete |
 | Ubuntu networking configuration | Complete |
+| Ubuntu NAT connectivity | Complete |
+| Kali installation and setup | Complete |
+| Kali NAT connectivity | Complete |
+| Host-only network configuration | Complete |
+| Kali–Ubuntu connectivity | Complete |
 | SSH server setup on Ubuntu | Complete |
 | Windows-to-Ubuntu SSH access | Complete |
-| Kali installation and setup | Complete |
-| Kali Git configuration | Complete |
-| GitHub SSH authentication | Complete |
-| Local repository initialization | Complete |
-| Project documentation | In Progress |
-| First GitHub push | Pending |
-| Kali–Ubuntu workflow | Pending |
-| Three-machine workflow | Pending |
+| Kali-to-Ubuntu SSH access | Complete |
+| Git installation / availability | Complete |
+| Git configuration on Kali | Complete |
+| GitHub SSH authentication from Kali | Complete |
+| GitHub repository creation | Complete |
+| Local repository initialization on Kali | Complete |
+| Initial project documentation | Complete |
+| First GitHub commit and push | Complete |
+| Ubuntu repository clone | Complete |
+| Kali → GitHub → Ubuntu workflow | Complete |
+| Windows repository clone and verification | Complete |
+| Three-machine workflow mini-boss | Complete |
 
 ## Current Focus
 
-**Mission 0.6 — Repository Initialization**
+**Level 1 — Memory Has a Structure**
 
-- [x] Create GitHub repository
-- [x] Initialize local Git repository
-- [x] Create initial directory structure
-- [x] Configure `.gitignore`
-- [x] Create README
-- [x] Create roadmap
-- [ ] Create progress tracker
-- [ ] Create changelog
-- [ ] Make first commit
-- [ ] Push to GitHub
+- [ ] Verify GCC and GDB availability
+- [ ] C data types and sizeof()
+- [ ] Variables, addresses and pointers
+- [ ] Arrays and strings
+- [ ] Stack and heap memory
+- [ ] malloc() and free()
+- [ ] Structures and memory layout
+- [ ] Inspect memory using GDB
+- [ ] Build Memory Explorer mini-boss
 
 ## Learning Progress
 
 | Domain | Status |
 |---|---|
+| Lab infrastructure | Complete |
 | Linux foundations | In Progress |
 | C programming for systems | Not Started |
 | Memory internals | Not Started |
@@ -72,6 +81,13 @@ Record each practical experiment with:
 | Mini-boss | 150 |
 | Final boss | 300 |
 
-**Current XP:** 0
+**Current XP:** 150
+
+### XP History
+
+| Achievement | XP |
+|---|---:|
+| Three-Machine Workflow mini-boss | 150 |
+| **Total** | **150** |
 
 XP is motivational. Practical demonstrations determine mission completion and level unlocks.
