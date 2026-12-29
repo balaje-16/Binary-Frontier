@@ -1,46 +1,28 @@
-# BINARY FRONTIER
+# Binary Frontier
 
-**Understand the machine. Find the weakness. Exploit the mechanism.**
+A hands-on journey into low-level computing, reverse engineering and binary security, starting from first principles.
 
-BINARY FRONTIER is my hands-on Offensive Security Learning & Research Lab, documenting my journey through Linux internals, binary exploitation, reverse engineering, cryptography, and security research.
+## Learning Roadmap
 
-This repository is not just a collection of commands or copied tutorials. It records experiments, source code, technical investigations, mistakes, and the mechanisms behind security vulnerabilities.
+- [ ] Binary and hexadecimal representation
+- [ ] CPU architecture and registers
+- [ ] Memory and pointers
+- [ ] x86-64 assembly
+- [ ] Stack and function calls
+- [ ] ELF executable format
+- [ ] Debugging with GDB
+- [ ] Reverse engineering
+- [ ] Binary vulnerability analysis
+- [ ] Binary exploitation and mitigations
 
-## Core Domains
+## Campaigns
 
-- **Binary Exploitation:** Memory corruption, stack behaviour, debugging, and exploitation fundamentals.
-- **Reverse Engineering:** ELF analysis, assembly, static and dynamic analysis.
-- **Cryptography:** Classical and modern cryptographic mechanisms, implementation analysis, and CTF challenges.
-- **Linux Internals:** Processes, memory, system calls, permissions, and executable formats.
-- **Security Research:** Vulnerability analysis, controlled experiments, and technical writeups.
+- **00-foundations** — Low-level computing fundamentals and practical exercises.
 
-## Lab Environment
+## Tools
 
-| System | Role |
-|---|---|
-| Windows | Project management, documentation, GitHub |
-| Kali Linux | Primary offensive-security workstation |
-| Ubuntu Server | Controlled lab environment |
-| Parrot OS | Secondary workstation |
+C, Assembly, GCC, GDB, NASM, Ghidra and Kali Linux.
 
-## Learning Philosophy
+## Objective
 
-1. Understand the mechanism before using the tool.
-2. Reproduce behaviour in controlled environments.
-3. Document observations, failures, and conclusions.
-4. Build practical tools instead of collecting certificates.
-5. Never test systems without authorization.
-
-## Current Campaign
-
-**Campaign 00 — The Awakening**
-
-December 2026: Linux foundations, C memory, process internals, assembly, debugging, and ELF analysis.
-
-## Progress
-
-See [PROGRESS.md](PROGRESS.md) for current milestones and [ROADMAP.md](ROADMAP.md) for the learning path.
-
----
-
-*Built through experiments, not shortcuts.*
+Understand how programs execute, how vulnerabilities emerge and how binaries can be analyzed through practical experimentation.

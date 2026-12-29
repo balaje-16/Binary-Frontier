@@ -22,3 +22,7 @@ core
 .vscode/
 .DS_Store
 Thumbs.db
+
+# Compiled binaries
+/campaigns/00-foundations/level-01-memory/memory_intro
+/campaigns/00-foundations/level-01-memory/pointer_info
